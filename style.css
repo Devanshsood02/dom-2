@@ -8,4 +8,41 @@ html,
 body {
   height: 100%;
   width: 100%;
+  background-color: black;
+}
+
+main h1 {
+  text-align: center;
+  font-size: 50px;
+  padding: 50px 0;
+  color: transparent;
+  -webkit-text-stroke: 1px white;
+}
+main .wraper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 40px;
+}
+main .wraper .box {
+  height: 300px;
+  width: 300px;
+  background-color: crimson;
+  border: 2px solid white;
+  border-radius: 10px;
+}
+main .wraper button {
+  color: white;
+  background-color: blue;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: 2px solid white;
+  border-radius: 10px;
+}
+main .wraper button:active {
+  scale: 0.95;
+  background-color: greenyellow;
+  color: black;
+  border: 2px solid black;
 }/*# sourceMappingURL=style.css.map */

@@ -8,4 +8,56 @@ html,
 body {
   height: 100%;
   width: 100%;
+  background-color: black;
+}
+
+@mixin flexuse($gap:0px){
+ display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: $gap;
+}
+
+
+main{
+ 
+ h1 {
+  text-align: center;
+  font-size: 50px;
+  padding: 50px 0;
+  color: transparent;
+  -webkit-text-stroke: 1px white;
+
+ 
+}
+      .wraper{
+       @include flexuse(40px);
+
+  .box{
+    height: 300px;
+    width: 300px;
+    background-color: crimson;
+    border: 2px solid white;
+    border-radius: 10px;
+
+  }
+
+  button{
+color: white;
+background-color: blue;
+padding: 10px 20px;
+cursor: pointer;
+ border: 2px solid white;
+    border-radius: 10px;
+  }
+
+button:active{
+  scale:0.95;
+  background-color: greenyellow;
+  color: black;
+  border:2px solid black;
+}
+
+}
 }
